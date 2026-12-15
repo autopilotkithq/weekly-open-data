@@ -19,6 +19,8 @@ Latest week: **2026-W51** (built 2026-12-15)
 - [SOURCES.md](data/2026-W51/SOURCES.md): source and licence of each file
 <!--LATEST_END-->
 
+To get a notice when a new week is added: **Watch** (top right of this page) → **Custom** → **Releases**. GitHub will then notify you of each new weekly release, according to your notification settings. A GitHub account is all you need.
+
 Older weeks stay in `data/<year>-W<week>/`.
 
 ## Columns
