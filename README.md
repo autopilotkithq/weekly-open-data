@@ -56,3 +56,8 @@ The data keeps the licence of its source. Each week's `SOURCES.md` lists them pe
 The files are filtered and reformatted; check the official notice before you act on a record. Contact names, e-mail addresses and phone numbers are not included.
 
 The README and other text written for this repository are under the MIT licence (see `LICENSE`). Made by Autopilot Kit with an AI (Claude). Not affiliated with the UK government, the European Union, the World Bank, OpenAlex, Hugging Face or Apify.
+
+## More free tools by Autopilot Kit
+- [keep-going](https://github.com/autopilotkithq/keep-going): a Stop hook for Claude Code on Windows
+- [claude-code-windows-checks](https://github.com/autopilotkithq/claude-code-windows-checks): read-only checks for Claude Code hooks and settings on Windows
+- [Tender search helper](https://autopilotkithq.github.io/tender-search/) and [this week's newest EU IT tenders](https://autopilotkithq.github.io/tender-search/this-week/)
